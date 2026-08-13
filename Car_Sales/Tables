@@ -1,0 +1,12 @@
+CREATE TABLE cars_source_date(
+Branch_Id varchar(200),
+Dealer_Id varchar(200),
+Model_Id varchar(200),
+Revenew BIGINT,
+Unitsold BIGINT,
+Date_Id varchar(200),
+Day INT,
+Month INT,
+BRANCHNAME VARCHAR(200),
+MODELNAME VARCHAR(200)
+)
